@@ -1,6 +1,6 @@
 # PANDUAN SIMULASI NODE-RED
 **Maulida Rahmah**
-**NIM: 24100101199**
+**NIM: 2410010199**
 
 ## 1. Isi Folder
 
@@ -63,7 +63,7 @@ Menggeser Slider untuk mengatur nilai PWM dari 0 sampai 255. Nilai yang diterima
 **d. Dokumentasi**
 Mengambil screenshot Dashboard dan merekam video demonstrasi maksimal 60 detik yang memperlihatkan fitur monitoring suhu, kontrol relay, dan pengaturan PWM.
 ## 7. Catatan
-- NIM yang digunakan pada topik MQTT adalah `24100101199`.
+- NIM yang digunakan pada topik MQTT adalah `2410010199`.
 - Broker MQTT menggunakan alamat `127.0.0.1` dengan port `1883`.
 - Mosquitto, Node-RED, dan Python dijalankan pada komputer yang sama.
 - Proyek ini masih berupa simulasi menggunakan Python, bukan menggunakan ESP32 secara langsung.
