@@ -1,6 +1,6 @@
 """
 Simulasi ESP32 untuk tugas Node-RED
-NIM: 24100101199
+NIM: 2410010199
 
 Program ini berjalan di komputer sebagai pengganti ESP32 fisik.
 - Mengirim suhu simulasi setiap 3 detik.
@@ -21,7 +21,7 @@ import time
 import threading
 import paho.mqtt.client as mqtt
 
-NIM = "24100101199"
+NIM = "2410010199"
 BROKER = "127.0.0.1"
 PORT = 1883
 
